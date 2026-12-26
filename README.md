@@ -140,7 +140,10 @@ The name "magic tee" is derived from the way in which power is divided among the
 In E Plane Tee the junction of the auxiliary arm is made on the broad wall of the main waveguide. And in H Plane Tee the junction of auxiliary arm is made on the narrow wall of the main waveguide.
 
 E Plane Tee H Plane Tee
+
+
 <img width="558" height="249" alt="image" src="https://github.com/user-attachments/assets/765529ad-9943-4690-98f1-1202398a1593" />
+
 
 #### 12. Matched Termination
 These are used for terminating the waveguide systems operating at low average power and are designed to absorb all the applied power assuring low SWR. Where a matched load is required as in the measurement of reflection, discontinuities of obstacle in waveguide systems, these components are used. These are also employed as a precise reference loads with tee junctions, directional couplers etc.
